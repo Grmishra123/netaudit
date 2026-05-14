@@ -1,0 +1,6 @@
+# NetAudit dependencies
+# All core functionality uses Python standard library only!
+# Optional: install these for enhanced output
+
+# No external dependencies required for core scanning
+# Python 3.10+ recommended
